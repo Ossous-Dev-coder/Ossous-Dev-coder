@@ -19,7 +19,7 @@ backend engineering with artificial intelligence.
 
 ### Databases & Infrastructure
 
-![Skills](https://skillicons.dev/icons?i=postgres,redis,docker,aws,nginx,linux)
+![Skills](https://skillicons.dev/icons?i=postgres,redis,docker,aws,nginx)
 
 ### Development Tools
 
