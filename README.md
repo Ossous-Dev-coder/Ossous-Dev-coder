@@ -1,29 +1,48 @@
-# Hi, I'm Youssef
+# GET /developer/youssef
 
-Backend, API & AI Developer focused on building scalable
-backend systems and intelligent applications.
+`200 OK`
 
-## Languages & Frameworks
+## Engineering systems. Building intelligence.
 
-![Skills](https://skillicons.dev/icons?i=cs,cpp,dotnet,py,fastapi)
+Backend · APIs · Artificial Intelligence
 
-## Databases & Caching
+```json
+{
+    "role": "Backend & AI Developer",
+    "location": "Morocco",
+    "mission": "Turn complex problems into software",
+    "status": "Always building"
+}
+```
 
-![Databases](https://skillicons.dev/icons?i=postgres,redis)
+## System Architecture
 
-## Cloud & DevOps
+```text
+ Client ───► API Layer ───► Core Engine
+                               │
+           ┌───────────────────┤
+           │                   │
+      Data Layer           AI Engine
+      SQL / Redis          LLMs / RAG
+           │                   │
+           └─────────┬─────────┘
+              Infrastructure
+               AWS / Docker
+```
 
-![DevOps](https://skillicons.dev/icons?i=docker,aws,nginx,linux)
+## Powered by
 
-## Development Tools
+![Stack](https://skillicons.dev/icons?i=cs,cpp,dotnet,py,fastapi,postgres,redis,docker,aws,nginx,linux,git&perline=6)
 
-![Tools](https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman)
+## Available Endpoints
 
-## AI Development
+| Method | Endpoint | Capability |
+|--------|----------|------------|
+| GET | /backend | Scalable systems |
+| POST | /apis | REST API development |
+| POST | /intelligence | LLMs, RAG & embeddings |
+| POST | /deploy | Cloud & containers |
 
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Vector Embeddings
-- AI Integration
-- Response Streaming
-- Ollama
+---
+
+> Less boilerplate. More engineering.
