@@ -1,61 +1,44 @@
-<p align="center">
-  <img src="./assets/banner.png" alt="Youssef Banner" width="100%" />
-</p>
+<div align="center">
 
-<h1 align="center">Hi, I'm Youssef 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:F97316&height=200&section=header&text=Youssef&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-<p align="center">
-  Backend, API & AI Developer building scalable systems and intelligent applications.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Backend+Developer;API+Developer;AI+Application+Developer;Building+software+that+solves+problems" />
 
-<p align="center">
-  <img src="./assets/avatar.png" alt="Youssef Avatar" width="160" style="border-radius: 50%;" />
-</p>
+<br>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=Building+backend+systems+that+solve+real+problems;Designing+APIs+and+database-driven+applications;Working+with+LLMs%2C+RAG%2C+embeddings+and+AI+apps" alt="Typing SVG" />
-</p>
+I build the systems behind applications, combining
+backend engineering with artificial intelligence.
+
+</div>
 
 ---
 
-## ⚒️ Tech I work with
+### Languages & Frameworks
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,postgres,redis,docker,aws,git,github,vscode,postman&perline=6" />
-</p>
+![Skills](https://skillicons.dev/icons?i=cs,cpp,dotnet,py,fastapi)
 
----
+### Databases & Infrastructure
 
-## 🚀 Featured Projects
+![Skills](https://skillicons.dev/icons?i=postgres,redis,docker,aws,nginx,linux)
 
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME/REPO_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_1&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/YOUR_USERNAME/REPO_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_2&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
+### Development Tools
 
----
+![Skills](https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,bash)
 
-## 📊 GitHub Stats
+### Artificial Intelligence
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+![LLMs](https://img.shields.io/badge/LLMs-161B22?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-F97316?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-161B22?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-F97316?style=for-the-badge)
+![Streaming](https://img.shields.io/badge/Streaming-161B22?style=for-the-badge)
 
 ---
 
-## ✨ A bit about me
+<div align="center">
 
-- I build backend systems, APIs, and database-driven applications
-- I also work on AI-powered apps using **LLMs, RAG, embeddings, and streaming**
-- Currently focused on building useful software that solves real problems
+**Build. Break. Learn. Repeat.**
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:0D1117&height=100&section=footer"/>
 
-<p align="center">
-  <i>Simple. Clean. Built with intention.</i>
-</p>
+</div>
