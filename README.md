@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Youssef
 
-<!--
-**Ossous-Dev-coder/Ossous-Dev-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend, API & AI Developer focused on building scalable
+backend systems and intelligent applications.
 
-Here are some ideas to get you started:
+## Languages & Frameworks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Skills](https://skillicons.dev/icons?i=cs,cpp,dotnet,py,fastapi)
+
+## Databases & Caching
+
+![Databases](https://skillicons.dev/icons?i=postgres,redis)
+
+## Cloud & DevOps
+
+![DevOps](https://skillicons.dev/icons?i=docker,aws,nginx,linux)
+
+## Development Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman)
+
+## AI Development
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Vector Embeddings
+- AI Integration
+- Response Streaming
+- Ollama
