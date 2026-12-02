@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:F97316&height=200&section=header&text=Youssef&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Backend+Developer;API+Developer;AI+Application+Developer;Building+software+that+solves+problems" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Backend+Developer;APIs+Developer;AI+Applications+Developer;Building+software+that+solves+problems" />
 
 <br>
 
